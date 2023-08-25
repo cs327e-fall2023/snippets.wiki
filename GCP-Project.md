@@ -27,7 +27,7 @@ Follow these steps to create and set up your GCP project for this class.
 
 9. Click on **Add** to add the instructor account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
 
-10. Enter **cs327e.spring2022@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
+10. Enter **cs327e.fall2023@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email account.
 
 11. Repeat steps 9 and 10 with your partner's gmail account to grant them ownership access to your joint GCP project. 
 
