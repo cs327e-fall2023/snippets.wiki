@@ -19,7 +19,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. Don't make any other changes. 
 1. Click the Create Instance button to create your MySQL instance. 
 1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-fall2023/snippets/wiki/Jupyter) to create your Jupyter notebook environment. 
-1. Once your Jupyter environment is running, click on the Jupyter Lab link for your notebook (you may need to refresh the page). 
+1. Once your Jupyter environment is running, click on the OPEN JUPYTERLAB link. 
 1. Inside Jupyter, open a terminal window and run the command `sudo apt-get install default-mysql-client`
 1. In your home directory, create a `.my.cnf` file with the following content: 
 
@@ -28,7 +28,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 `password={password}`<br>
 `host={private IP address}`<br>
 
-Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. <br>
+Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. Do not change the first two lines of the file. <br>
 **If you don't know how to use vim, refer to [this guide](https://github.com/cs327e-fall2023/snippets/wiki/.my.cnf).**
 
 23. From terminal, run `chmod 600 ~/.my.cnf` to secure your file. 
