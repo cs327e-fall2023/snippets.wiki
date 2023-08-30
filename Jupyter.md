@@ -12,5 +12,5 @@ Follow this guide to set up your Jupyter notebook environment for this class.
 1. Keep the defaults for network (default), machine type (n1-standard-4), and disk (100 GB).  
 1. Do not change any other settings.
 1. Click the **Create button** at the bottom of the page to create your instance. 
-1. Once your instance comes up, you can click on the Jupyter Lab link to start using it. 
+1. Once your instance comes up, click on the OPEN JUPYTERLAB link to open it. 
 1. Your Jupyter Lab setup is complete, you can go back to the MySQL guide to finish the setup. 
