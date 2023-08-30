@@ -13,4 +13,4 @@ Follow this guide to set up your Jupyter notebook environment for this class.
 1. Do not change any other settings.
 1. Click the **Create button** at the bottom of the page to create your instance. 
 1. Once your instance comes up, you can click on the Jupyter Lab link to start using it. 
-1. Your Jupyter Lab setup is complete, but you need to stop your instance before you leave this page. If you forget to stop it, you will quickly run out of GCP credits! You can stop the notebook by selecting the notebook and clicking on the Stop button at the top. Please get in the habit of stopping all of your resources (Jupyter Lab, MySQL, Postgres, etc.) when you are not using them so that your GCP credits will last through the end of the term. 
+1. Your Jupyter Lab setup is complete, you can go back to the MySQL guide to finish the setup. 
