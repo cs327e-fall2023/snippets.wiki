@@ -28,21 +28,23 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 `password={password}`<br>
 `host={private IP address}`<br>
 
-Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. Do not change the first two lines of the file. <br>
-**If you don't know how to use vim, refer to [this guide](https://github.com/cs327e-fall2023/snippets/wiki/.my.cnf).**
+Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. Do not change the first two lines of the file. **If you don't know how to use vim, refer to [this guide](https://github.com/cs327e-fall2023/snippets/wiki/.my.cnf).**
 
 23. From terminal, run `chmod 600 ~/.my.cnf` to secure your file. 
-24. From terminal, run `mysql` to bring up the mysql client. If you're able to connect to your instance, your environment is set up properly. You should see:<br>
+24. From terminal, run `mysql` to bring up the mysql client. If you're able to connect to your MySQL instance, your environment is set up properly. You should see this output:<br>
 
-`(base) jupyter@notebook:~$ mysql`<br>
-`Welcome to the MariaDB monitor.  Commands end with ; or \g.`<br>
-`Your MySQL connection id is 154`<br>
-`Server version: 8.0.18-google (Google)`<br><br>
+```
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 58
+Server version: 8.0.31-google (Google)
 
-`Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.`<br>
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
 
-`Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.`<br>
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 
-`MySQL [(none)]> `<br>
+MySQL [(none)]> 
+```
 
-25. Once you have tested connectivity, you need to stop your MySQL and Jupyter instances. If you forget to stop to do so, you will quickly run out of GCP credits! You can stop Jupyter by selecting the instance and clicking on the Stop button at the top. Similarly, you click on the MySQL instance and at the top, you will find a Stop button. Please get in the habit of stopping all of your resources (Jupyter Lab, MySQL, Postgres, etc.) when you're not using them so that your GCP credits will last through the end of the term.
+If you don't see this output, double check your IP address and password. If you get stuck, come to Office Hours to troubleshoot. <br>
+
+25. Once you have successfully tested your connectivity, your setup is complete. However, you still need to stop your MySQL and Jupyter instances. If you forget to stop to do so, you will quickly run out of GCP credits! You can stop Jupyter by selecting the instance and clicking on the Stop button at the top. Similarly, click on the MySQL instance and at the top of the page, you will find a Stop button. Please get in the habit of stopping all of your resources (Jupyter Lab, MySQL, Postgres, etc.) when you're not using them so that your GCP credits can last through the end of the term.
