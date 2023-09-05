@@ -30,8 +30,8 @@ Follow this guide to set up your Postgres database environment for this class.
 `export PGUSER=postgres`<br>
 `export PGPASSWORD={password}`<br>
 
-16. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
-17. Run `psql` to bring up the postgres client. If your output looks like this, your Postgres setup is complete. 
+24. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
+25. Run `psql` to bring up the postgres client. If your output looks like this, your Postgres setup is complete. 
 
 ```
 (base) jupyter@jupyterlab:~$ psql
@@ -42,4 +42,4 @@ Type "help" for help.`
 postgres=>
 ```
 
-18. If your output looks similar to this one, your setup is complete. If you got an error, double check your IP address and password. Once you are done, please remember to stop your Postgres instance. 
+26. If your output looks similar to this one, your setup is complete. If you got an error, double check your IP address and password. Once you are done, please remember to stop your Postgres instance. 
