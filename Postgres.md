@@ -13,8 +13,8 @@ Follow this guide to set up your Postgres database environment for this class.
 1. Click on Customize your instance
 1. Expand the Connections section and **uncheck Public IP** and **check Private IP**. For the network, choose default. 
 1. Don't make any other changes. 
-1. Click the Create Instance button at the bottom of the page to create your Postgres instance. 
-1. While your instance is coming up, go to Vertex AI and start up your Jupyter Lab instance. 
+1. Click the Create Instance button at the bottom of the page. 
+1. While your instance is coming up, start up your Jupyter Lab instance from the Vertex AI workbench page. 
 1. Inside Jupyter Lab, open a terminal window and run the following commands:
 1. `sudo apt update`
 1. `sudo apt -y install gnupg2`
