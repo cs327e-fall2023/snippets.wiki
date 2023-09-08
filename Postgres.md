@@ -30,7 +30,7 @@ Follow this guide to set up your Postgres database environment for this class.
 `export PGUSER=postgres`<br>
 `export PGPASSWORD={password}`<br>
 
-24. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
+24. Run `source .bashrc` to set the environment variables or just open a new terminal window.
 25. Run `psql` to bring up the postgres client. If your output looks like this, your Postgres setup is complete. 
 
 ```
