@@ -22,7 +22,7 @@ Follow this guide to set up your Postgres database environment for this class.
 1. `echo "deb http://apt.postgresql.org/pub/repos/apt/ $(lsb_release -cs)-pgdg main" |sudo tee /etc/apt/sources.list.d/pgdg.list`
 1. `sudo apt update`
 1. `sudo apt -y install postgresql-client-15`
-1. Create a `.bash_profile` file in your home directory ([similar to creating the cnf file](https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file)) with the following lines:
+1. Create a `.bashrc` file in your home directory ([similar to creating the cnf file](https://github.com/cs327e-fall2021/snippets/wiki/Creating-.my.cnf-file)) with the following lines:
 
 `export PGDATABASE=postgres`<br>
 `export PGHOST={private IP}`<br>
