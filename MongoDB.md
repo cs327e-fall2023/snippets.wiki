@@ -23,10 +23,20 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Once all the sample data has been loaded, the database deployment will show the message "Sample dataset successfully loaded". 
 1. Click on the Browse Collections button and make sure you have 9 collections listed (sample_airbnb - sample_weatherdata). 
 
-## Connect to Cluster from JupyterLab
+## Whitelist IP
+1. Back in the GCP console, start up your JupyterLab environment. 
+1. Open the Compute Engine page and find the external IP address assigned to your JupyterLab. Copy the address. 
+1. Open Atlas and click on the Network Access link from the left-hand navigation. 
+1. Click the Add IP address button. 
+1. In the Access List Entry field, enter your IP address. 
+1. In the Comment field, enter a descriptive name e.g. jupyter2. 
+1. Click the Confirm button. 
 
-
-
+## Install MongoDB shell (mongosh)
+1. Go to JupyterLab and open a terminal
+1. From the terminal, run these commands to install the MongoDB shell known as mongosh
+1. 
+ 
 
 
  
