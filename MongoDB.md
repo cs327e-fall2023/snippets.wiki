@@ -29,7 +29,7 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Open Atlas and click on the Network Access link from the left-hand navigation. 
 1. Click the Add IP address button. 
 1. In the Access List Entry field, enter your IP address. 
-1. In the Comment field, enter a descriptive name e.g. jupyter2. 
+1. In the Comment field, enter a descriptive name e.g. jupyterlab. 
 1. Click the Confirm button.
 1. You should see the message "We are deploying your changes (current action: configuring MongoDB)" show up on the Network Access page.  
 
@@ -68,7 +68,7 @@ You can opt-out by running the disableTelemetry() command.
 Atlas atlas-247t2h-shard-0 [primary] test> 
 ```
 
- 
+Note: each time you restart your JupyterLab, a new external IP address will be assigned to it. This means that you will need to update the IP address for JupyterLab in the Network Access page in Atlas (see Whitelist IP section above). 
 
 
  
