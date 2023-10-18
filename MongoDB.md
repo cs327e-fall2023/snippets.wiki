@@ -24,7 +24,7 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Once all the sample data has been loaded, the database deployment will show the message "Sample dataset successfully loaded". 
 1. Click the Browse Collections button and make sure you see 9 collections listed (from sample_airbnb to sample_weatherdata). 
 
-_Please share the database account details with your project partner. _
+_Please share the database account details with your project partner._
 
 ## Whitelist IP
 1. Back in the GCP console, start up your JupyterLab environment. 
