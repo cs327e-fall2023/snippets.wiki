@@ -18,10 +18,13 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Click Shared to create a free shared cluster and choose Google Cloud as the provider. 
 1. Choose Iowa as the region and keep the other default values. 
 1. Click Create Cluster. Wait for a few seconds for the cluster to get created. 
-1. Once created, you will see it show up in the Overview page. 
+1. You will be prompted to create a database account. Choose a username and password for your account. 
+1. Once your cluster has been created, you will see it show up in the Overview page. 
 1. In the database deployment section of the Overview page, click on the Load Sample Data button. Wait about 5 minutes. 
 1. Once all the sample data has been loaded, the database deployment will show the message "Sample dataset successfully loaded". 
 1. Click the Browse Collections button and make sure you see 9 collections listed (from sample_airbnb to sample_weatherdata). 
+
+_Please share the database account details with your project partner. _
 
 ## Whitelist IP
 1. Back in the GCP console, start up your JupyterLab environment. 
@@ -69,8 +72,6 @@ You can opt-out by running the disableTelemetry() command.
 
 Atlas atlas-247t2h-shard-0 [primary] test> 
 ```
-
-Please share the database user account details with your project partner. 
 
 
  
