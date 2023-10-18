@@ -22,7 +22,7 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Once your cluster has been created, you will see it show up in the Overview page. 
 1. In the database deployment section of the Overview page, click on the Load Sample Data button. Wait about 5 minutes. 
 1. Once all the sample data has been loaded, the database deployment will show the message "Sample dataset successfully loaded". 
-1. Click the Browse Collections button and make sure you see 9 collections listed (from sample_airbnb to sample_weatherdata). 
+1. Click the Browse Collections button and make sure you see 9 databases listed (from sample_airbnb to sample_weatherdata). 
 
 _Please share the database account details with your project partner._
 
