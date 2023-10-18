@@ -4,7 +4,7 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Go to the GCP console and open MongoDB Atlas from the Partner Solutions section. 
 1. On the MongoDB Atlas (Pay as You Go) page, click on the Subscribe button. _Note: If you get an error, that means that you don't have access to the billing account and your parter will need to do this step. 
 1. Create an account on mongodb.com. Note: each partner needs to do this step. 
-1. Once you have a registered for an your account, you should be redirected to Atlas or go to https://cloud.mongodb.com if you are not redirected. 
+1. Once you have a registered for an your account, you should be redirected to Atlas or go to https://cloud.mongodb.com if you are not redirected automatically. 
 1. On the Welcome to Atlas page, choose these options:
    - What is your primary goal? **Learn MongoDB.**
    - How long have you been developing software with MongoDB? **New to MongoDB.**
