@@ -73,5 +73,6 @@ You can opt-out by running the disableTelemetry() command.
 Atlas atlas-247t2h-shard-0 [primary] test> 
 ```
 
+Your setup is complete. Going forward, you can bring up Atlas directly from https://cloud.mongodb.com without going through the GCP console. 
 
  
