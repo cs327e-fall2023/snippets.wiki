@@ -45,9 +45,9 @@ _Note: each time you restart your JupyterLab environment, a new external IP addr
 1. `mongosh --version`
 
 ## Test Connectivity
-1. Back in Atlas, from the left-hand navigation, click on Databases in the Deployments section. This brings up your cluster. 
-1. Click on the Connect button for your cluster from the Database Deployments page. 
-1. Select Shell and copy the connection string. It should look like this:
+1. Back in Atlas, from the left-hand navigation, click on Databases under the Deployments section.  
+1. From the Databases page, click on the Connect button to connect to your cluster. 
+1. Select Shell and copy the connection string. It should look similar to this:
 `mongosh "mongodb+srv://freesharedcluster.g22qkgv.mongodb.net/" --apiVersion 1 --username atlas`
 1. Back in JupyterLab, paste the connection string for your cluster into a terminal window. 
 1. You will be prompted to enter your password. 
@@ -70,6 +70,7 @@ You can opt-out by running the disableTelemetry() command.
 Atlas atlas-247t2h-shard-0 [primary] test> 
 ```
 
+Please share the database user account details with your project partner. 
 
 
  
