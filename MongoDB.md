@@ -33,6 +33,8 @@ Follow this procedure to set up your MongoDB environment for this class.
 1. Click the Confirm button.
 1. You should see the message "We are deploying your changes (current action: configuring MongoDB)" show up on the Network Access page.  
 
+_Note: each time you restart your JupyterLab environment, a new external IP address will be assigned to the VM. This means that you will need to update your IP address in the Network Access page whenever you restart your work. _
+
 ## Install MongoDB shell (mongosh)
 1. Go to JupyterLab and open a terminal
 1. From the terminal, run these commands to install the MongoDB shell known as mongosh
@@ -68,7 +70,6 @@ You can opt-out by running the disableTelemetry() command.
 Atlas atlas-247t2h-shard-0 [primary] test> 
 ```
 
-Note: each time you restart your JupyterLab, a new external IP address will be assigned to it. This means that you will need to update the IP address for JupyterLab in the Network Access page in Atlas (see Whitelist IP section above). 
 
 
  
