@@ -83,6 +83,7 @@ Last, but not least, you should also add your partner to your Atlas instance, so
 1. Add your partner's email address and click Invite to Organization.
 
 
-Your setup is complete. Going forward, you can bring up Atlas directly from https://cloud.mongodb.com without going through the GCP console. 
+
+Your setup is complete. Going forward you can bring up Atlas directly from https://cloud.mongodb.com without going through the GCP console. 
 
  
