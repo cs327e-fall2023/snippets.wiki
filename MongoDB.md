@@ -73,6 +73,16 @@ You can opt-out by running the disableTelemetry() command.
 Atlas atlas-247t2h-shard-0 [primary] test> 
 ```
 
+## Adding your Project Partner
+
+Last, but not least, you should also add your partner to your Atlas instance, so that they can connect to the same MongoDB cluster with their mongodb.com account. 
+
+1. From Atlas, click on the Access Manager drop-down list from the top of the page. 
+1. Choose Project Access. 
+1. Click on the Invite Users button. 
+1. Add your partner's email address and click Invite to Organization.
+
+
 Your setup is complete. Going forward, you can bring up Atlas directly from https://cloud.mongodb.com without going through the GCP console. 
 
  
