@@ -32,6 +32,23 @@ This creates the movie graph and you should soon see the 171 node labels and 253
 
 #### Part 5: Install Neo4j Shell
 1. Open JupyterLab on GCP
-1. 
+1. Open a terminal and run these commands:
+1. `wget https://dist.neo4j.org/cypher-shell/cypher-shell_5.13.0_all.deb`
+1. `sudo apt install ./cypher-shell_5.13.0_all.deb`
+1. `cypher-shell -v`
+
+The expected output from the previous command is:<br>
+`Cypher-Shell 5.13.0`
+
+#### Part 6: Connect to your Neo4j Aura database from JupyterLab
+1. From your terminal on JupyterLab, run: `cypher-shell -a <NEO4J_URI> -u neo4j -p <NEO4J_PASSWORD>`
+
+   Replace `<NEO4J_URI>` with your URI and `<NEO4J_PASSWORD>` with your password. Your credentials are in the `credentials.txt` file that you
+   downloaded when you created your Neo4j instance. 
+
+   For example: `cypher-shell -h neo4j+s://0a734789.databases.neo4j.io -u neo4j -p password`
+
+Your setup is complete. Please go back to the Neo4j Aura console and pause your instance. 
+
 
 
