@@ -28,6 +28,7 @@ CREATE (LillyW:Person {name:'Lilly Wachowski', born:1967})
 CREATE (LanaW:Person {name:'Lana Wachowski', born:1965})
 CREATE (JoelS:Person {name:'Joel Silver', born:1952})
 ```
+This creates the movie graph and you should soon see the 171 node labels and 253 relationship types on the left-side of the editor. 
 
 #### Part 5: Install Neo4j Shell
 1. Open JupyterLab on GCP
