@@ -8,16 +8,28 @@
 #### Part 2: Create Neo4j Instance
 1. On the Instances page in Neo4j Aura, click the New Instance button. 
 1. On the Create an Instance page, choose the smallest instance size (1 GB of memory, 1 CPU, 2 GB of storage for $0.09/hour), keep the instance name the same, select I understand, and click the Create button. 
-1. On the next page, you should see your Instance01 being created. Wait a couple of minutes until this completes. 
-1. When your instance is running, click on connect to it. 
+1. On the next page, you should see your Instance01 being created. Wait a couple minutes until this completes. 
+1. When your instance is running, click on Open to connect to it. 
 
-#### Part 3: Create Sample Datasets
+#### Part 3: Create Sample Dataset
 1. In Neo4j Aura, copy the connection URL for your instance. 
 1. Open the Neo4j Browser at [https://browser.neo4j.io/](https://browser.neo4j.io/)
 1. In the Connect to Neo4j page, paste the connection string and enter your Neo4j username and password. Click Connect. 
-1. Once connected to the Neo4j Browser, enter :play movie-graph in the top field and click the arrow to run. 
+1. Once connected to the Neo4j Browser, enter `:play movie-graph` in the editor and click the arrow to run.
+1. On the second page of the `:play movie-graph`, click the arrow to run the page that has the CREATE commands that look like this: 
 
-#### Part 4: Install Neo4j Shell
+```
+CREATE (TheMatrix:Movie {title:'The Matrix', released:1999, tagline:'Welcome to the Real World'})
+CREATE (Keanu:Person {name:'Keanu Reeves', born:1964})
+CREATE (Carrie:Person {name:'Carrie-Anne Moss', born:1967})
+CREATE (Laurence:Person {name:'Laurence Fishburne', born:1961})
+CREATE (Hugo:Person {name:'Hugo Weaving', born:1960})
+CREATE (LillyW:Person {name:'Lilly Wachowski', born:1967})
+CREATE (LanaW:Person {name:'Lana Wachowski', born:1965})
+CREATE (JoelS:Person {name:'Joel Silver', born:1952})
+```
+
+#### Part 5: Install Neo4j Shell
 1. Open JupyterLab on GCP
 1. 
 
