@@ -48,6 +48,16 @@ The expected output from the previous command is:<br>
 
    For example: `cypher-shell -h neo4j+s://0a734789.databases.neo4j.io -u neo4j -p password`
 
+The expected output from the previous command is:
+
+```
+(base) jupyter@jupyterlab2:~$ cypher-shell -a neo4j+s://0a704781.databases.neo4j.io -u neo4j -p p4vnzZs-dzEeboBLZLSfCX5C9Gm1pdzRKVFJr3qUiXE
+Connected to Neo4j using Bolt protocol version 5.3 at neo4j+s://0a704781.databases.neo4j.io:7687 as user neo4j.
+Type :help for a list of available commands or :exit to exit the shell.
+Note that Cypher queries must end with a semicolon.
+neo4j@neo4j> 
+```
+
 Your setup is complete. Please go back to the Neo4j Aura console and pause your instance. 
 
 
