@@ -58,7 +58,7 @@ Note that Cypher queries must end with a semicolon.
 neo4j@neo4j> 
 ```
 
-Your setup is complete. Please go back to the Neo4j Aura console and pause your instance. 
+Your setup is complete. Please go back to the [Neo4j Aura console](https://console.neo4j.io/) and pause your instance. 
 
 
 
