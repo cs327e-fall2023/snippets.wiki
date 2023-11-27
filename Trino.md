@@ -157,11 +157,12 @@ EOF
 Now create some test data in Mongo:
 
 7. `mongosh`
-8. `use final_project;`
-9. `db.createCollection('person');`
-10. `db.person.insertOne({'name': 'Alice'});`
-11. `db.person.insertOne({'name': 'Bob'});`
-12. `db.person.findOne();`
+8. `use college;`
+9. `db.createCollection('takes');`
+10. `db.takes.insertMany({'sid': 'kev18', 'cno': 'CS329E'}, {'sid': 'bzen26', 'cno': 'CS329E', 'grade': 'B+'});`
+11. `db.takes.insertMany({'sid': 'jc', 'cno': 'CS327E'}, {'sid': 'paulg', 'cno': 'CS326E', 'grade': '-A'});`
+12. `db.takes.insertMany({'sid': 'jerryh', 'cno': 'CS329E'}, {'sid': 'jerryh', 'cno': 'CS327E', 'grade': 'B'});`
+12. `db.takes.findOne();`
 
 ### Part 7: Install the Trino cli on your VM
 1. `wget https://repo1.maven.org/maven2/io/trino/trino-cli/432/trino-cli-432-executable.jar`
