@@ -159,9 +159,7 @@ Now create some test data in Mongo:
 7. `mongosh`
 8. `use college;`
 9. `db.createCollection('takes');`
-10. `db.takes.insertMany({'sid': 'kev18', 'cno': 'CS329E'}, {'sid': 'bzen26', 'cno': 'CS329E', 'grade': 'B+'});`
-11. `db.takes.insertMany({'sid': 'jc', 'cno': 'CS327E'}, {'sid': 'paulg', 'cno': 'CS326E', 'grade': '-A'});`
-12. `db.takes.insertMany({'sid': 'jerryh', 'cno': 'CS329E'}, {'sid': 'jerryh', 'cno': 'CS327E', 'grade': 'B'});`
+10. `db.takes.insertMany([{'sid': 'kev18', 'cno': 'CS329E'}, {'sid': 'bzen26', 'cno': 'CS329E', 'grade': 'B+'}, {'sid': 'jc', 'cno': 'CS327E'}, {'sid': 'paulg', 'cno': 'CS326E', 'grade': '-A'}, {'sid': 'jerryh', 'cno': 'CS329E'}, {'sid': 'jerryh', 'cno': 'CS327E', 'grade': 'B'}]);`
 12. `db.takes.findOne();`
 
 ### Part 7: Install the Trino cli on your VM
