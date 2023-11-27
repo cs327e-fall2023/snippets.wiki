@@ -1,4 +1,6 @@
-This guide has 11 parts. It walks you through how to set up Trino in your GCP project. [Trino](https://trino.io/docs/current/index.html) is a query federation service that allows us to query across diverse database sources, including MySQL, Postgres, MongoDB, and BigQuery. 
+This guide has eleven parts. It walks you through how to set up Trino in your GCP project. 
+
+[Trino](https://trino.io/docs/current/index.html) is a query federation service that allows us to query across diverse database sources, including MySQL, Postgres, MongoDB, and BigQuery. 
 
 ### Part 1: Create a VM for running Trino
 1. Go to the GCP console and find the Compute Engine page
@@ -243,9 +245,9 @@ Your setup is now complete!
 
 ### Part 11: Restarting Trino and MongoDB:
 You'll need to stop your Trino VM in addition to JupyterLab, MySQL, and Postgres. When you start it back up, the Trino service will need to be manually restarted as: <br>
-`sudo service trino start`<br>
+`sudo service trino start`<br><br>
 MongoDB should restart automatically, you can check that it is running as follows:<br>
-`sudo systemctl status mongod`<br>
+`sudo systemctl status mongod`<br><br>
 If MongoDB is not running, start it up as follows:<br>
 `sudo systemctl start mongod`
 
