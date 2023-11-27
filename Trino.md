@@ -1,6 +1,6 @@
 This guide has 11 parts. It walks you through how to set up Trino in your GCP project. [Trino](https://trino.io/docs/current/index.html) is a query federation service that allows us to query across diverse database sources, including MySQL, Postgres, MongoDB, and BigQuery. 
 
-### Part 1: Create a VM for running trino
+### Part 1: Create a VM for running Trino
 1. Go to the GCP console and find the Compute Engine page
 1. Click on Create Instance
 1. On the next page, choose these options:
@@ -17,14 +17,14 @@ This guide has 11 parts. It walks you through how to set up Trino in your GCP pr
    * Firewall: Allow HTTP and HTTPS traffic
 1. Click Create
 
-### Part 2: Connect to trino VM
-1. Once your trino VM has been created, click on the down arrow next to the SSH option
+### Part 2: Connect to Trino VM
+1. Once your Trino VM has been created, click on the down arrow next to the SSH option
 1. Choose View gcloud command and then Run in Cloud Shell. This opens up a Cloud Shell terminal at the bottom of your screen 
 1. Click the Maximize or Open in New Window option on the right side of the Cloud Shell terminal
-1. Hit Return to ssh into your trino VM. You may be prompted to grant Cloud Shell access to your trino VM. Click Authorize.  
+1. Hit Return to ssh into your Trino VM. You may be prompted to grant Cloud Shell access to your Trino VM. Click Authorize.  
 
-### Part 3: Configure VM for trino
-1. Once connected to your trino VM over ssh, run the command: `sudo vim /etc/security/limits.conf`
+### Part 3: Configure VM for Trino
+1. Once connected to your Trino VM over ssh, run the command: `sudo vim /etc/security/limits.conf`
 1. Add the following lines to `limits.conf`:
    ```
    trino soft nofile 131072
@@ -54,7 +54,7 @@ openjdk version "21.0.1" 2023-10-17 LTS
 OpenJDK Runtime Environment Temurin-21.0.1+12 (build 21.0.1+12-LTS)
 OpenJDK 64-Bit Server VM Temurin-21.0.1+12 (build 21.0.1+12-LTS, mixed mode, sharing)
 ```
-### Part 4: Install trino
+### Part 4: Install Trino
 1. Run the following commands on your trino VM:
 1. `sudo yum install wget`
 1. `wget https://repo1.maven.org/maven2/io/trino/trino-server-rpm/432/trino-server-rpm-432.rpm`
@@ -161,7 +161,7 @@ Now create some test data in Mongo:
 11. `db.person.insertOne({'name': 'Bob'});`
 12. `db.person.findOne();`
 
-### Part 7: Install the trino cli on your VM
+### Part 7: Install the Trino cli on your VM
 1. `wget https://repo1.maven.org/maven2/io/trino/trino-cli/432/trino-cli-432-executable.jar`
 1. `mv trino-cli-432-executable.jar trino`
 1. `chmod +x trino`
@@ -181,7 +181,7 @@ $ trino --version
 Trino CLI 432
 ```
 
-### Part 8: Run some basic queries from the trino cli
+### Part 8: Run some basic queries from the Trino cli
 1. `trino --server http://localhost:8080`
 1. `trino> show catalogs;`
 1. You should see:
@@ -221,7 +221,7 @@ trino> show tables from bigquery.final_project;
 trino> select * from bigquery.final_project.person;
 ```
 
-### Part 9: Install the trino cli on JupyterLab
+### Part 9: Install the Trino cli on JupyterLab
 1. Open JupyterLab and run the following commands in a terminal window:
 1. wget https://repo1.maven.org/maven2/io/trino/trino-cli/432/trino-cli-432-executable.jar
 1. mv trino-cli-432-executable.jar trino
@@ -230,9 +230,9 @@ trino> select * from bigquery.final_project.person;
 
 Note: `/usr/local/bin` should already be in your PATH, you don't need to add it in this case.  
 
-### Part 10: Connect to trino from JupyterLab
+### Part 10: Connect to Trino from JupyterLab
 1. Open the GCP console and go to the Compute Engine page
-1. Copy the private IP of your trino VM
+1. Copy the private IP of your Trino VM
 1. Go back to JupyterLab and open a terminal window
 1. Replace the IP address from the command below and then run it:
 `trino http://10.128.0.5:8080`
@@ -241,10 +241,10 @@ Note: `/usr/local/bin` should already be in your PATH, you don't need to add it 
 
 Your setup is now complete! 
 
-### Part 11: Restarting trino and mongodb:
-You'll need to stop your trino VM in addition to JupyterLab, MySQL, and Postgres. When you start it back up, the trino service needs to be manually restarted as: <br>
+### Part 11: Restarting Trino and MongoDB:
+You'll need to stop your Trino VM in addition to JupyterLab, MySQL, and Postgres. When you start it back up, the Trino service will need to be manually restarted as: <br>
 `sudo service trino start`<br>
-MongoDB should restart automatically, you can check that it is by running:<br>
+MongoDB should restart automatically, you can check that it is running as follows:<br>
 `sudo systemctl status mongod`
 If MongoDB is not running, start it up as follows:
 `sudo systemctl start mongod`
