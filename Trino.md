@@ -246,6 +246,6 @@ You'll need to stop your Trino VM in addition to JupyterLab, MySQL, and Postgres
 `sudo service trino start`<br>
 MongoDB should restart automatically, you can check that it is running as follows:<br>
 `sudo systemctl status mongod`
-If MongoDB is not running, start it up as follows:
+If MongoDB is not running, start it up as follows:<br>
 `sudo systemctl start mongod`
 
