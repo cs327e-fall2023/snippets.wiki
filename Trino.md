@@ -1,7 +1,6 @@
-Follow these steps to set up your environment for [Trino](https://trino.io/docs/current/index.html). Trino is the query federation engine that we are using to query across MySQL, Postgres, Mongo, and BigQuery databases. 
+This guide has 11 parts. It walks you through how to set up Trino in your GCP project. [Trino](https://trino.io/docs/current/index.html) is a query federation service that allows us to query across diverse database sources, including MySQL, Postgres, MongoDB, and BigQuery. 
 
 ### Part 1: Create a VM for running trino
-
 1. Go to the GCP console and find the Compute Engine page
 1. Click on Create Instance
 1. On the next page, choose these options:
