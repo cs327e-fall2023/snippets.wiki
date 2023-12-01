@@ -10,6 +10,7 @@ This guide has eleven parts. It walks you through how to set up Trino in your GC
    * Region: us-central1 
    * Machine configuration: E2
    * Machine type: e2-highmem-2 (16G of RAM, 2 vCPUs)
+   * Host maintenance: Migrate VM instance (Recommended)
    * OS Version: CentOS
    * OS Version: CentOS 7
    * Boot Disk Size: 20GB
