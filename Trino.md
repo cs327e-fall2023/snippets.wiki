@@ -254,7 +254,7 @@ If MongoDB is not running, start it up as follows:<br>
 
 ### Part 12: Configure Mongo to allow remote connections:
 
-1. ssh into your Trino VM (refer to Part 2 if you have questions on how to SSH):
+1. SSH into your Trino VM (refer to Part 2 if you have questions on how to SSH):
 1. Run: `sudo vim /etc/mongod.conf`
 1. Inside `/etc/mongod.conf` file, replace `bindIp: 127.0.0.1` with: `bindIp: 0.0.0.0`
 1. Run: `:wq!` to save the file and quit vim
