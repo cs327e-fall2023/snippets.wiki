@@ -259,3 +259,4 @@ If MongoDB is not running, start it up as follows:<br>
 1. Inside the /etc/mongod.conf file, comment out the line that starts with `bindIp: 127.0.0.1`. You want to replace `bindIp: 127.0.0.1` with `#bindIp: 127.0.0.1`
 1. `:wq!` to save the file and quit vim
 1. `sudo systemctl restart mongod`
+1. Now go back to your Final Project MongoDB notebook and after changing the URL, you should be able to connect and run the rest of the cells
