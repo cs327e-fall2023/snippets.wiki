@@ -23,7 +23,8 @@ This guide has eleven parts. It walks you through how to set up Trino in your GC
 ### Part 2: Connect to Trino VM
 1. Once your Trino VM has been created, click on the down arrow next to the SSH option
 1. Choose View gcloud command and then Run in Cloud Shell. This opens up a Cloud Shell terminal at the bottom of your screen 
-1. Click the Maximize or Open in New Window option on the right side of the Cloud Shell terminal
+1. Click the Maximize or Open in New Window option on the right side of the Cloud Shell terminal. 
+1. You should see the command `gcloud compute ssh --zone "us-central1-a" "trino" --project "cs327e-fa2023"` (but with your project instead of cs327e-fa2023) 
 1. Hit Return to ssh into your Trino VM. You may be prompted to grant Cloud Shell access to your Trino VM. Click Authorize.  
 
 ### Part 3: Configure VM for Trino
