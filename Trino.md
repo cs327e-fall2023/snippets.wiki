@@ -167,8 +167,8 @@ Now create some test data in Mongo:
 1. `wget https://repo1.maven.org/maven2/io/trino/trino-cli/432/trino-cli-432-executable.jar`
 1. `mv trino-cli-432-executable.jar trino`
 1. `chmod +x trino`
-1. `sudo mv trino usr/local/bin`
-1.  append `usr/local/bin` to your `PATH` variable as follows: <br>
+1. `sudo mv trino /usr/local/bin`
+1.  append `/usr/local/bin` to your `PATH` variable as follows: <br>
     * `vim .bash_profile` <br>
     * change the line in the `.bash_profile` to:<br>
       `PATH=$PATH:$HOME/.local/bin:$HOME/bin:/usr/local/bin`<br>
