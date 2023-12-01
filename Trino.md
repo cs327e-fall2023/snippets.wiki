@@ -255,8 +255,9 @@ If MongoDB is not running, start it up as follows:<br>
 ### Part 12: Configure Mongo to allow remote connections:
 
 1. ssh into your Trino VM (refer to Part 2 if you have questions on how to SSH):
-1. `sudo vim /etc/mongod.conf`
+1. Run: `sudo vim /etc/mongod.conf`
 1. Inside `/etc/mongod.conf` file, replace `bindIp: 127.0.0.1` with: `bindIp: 0.0.0.0`
-1. `:wq!` to save the file and quit vim
-1. `sudo systemctl restart mongod`
+1. Run: `:wq!` to save the file and quit vim
+1. Run: `sudo systemctl restart mongod` to restart MongoDB
+1. Run: `sudo systemctl status mongod` to make sure that it's active
 1. Now go back to `final-project-mongodb.ipynb` and after changing the URL, you should be able to connect to your new Mongo and run the rest of the cells to create and populate the collection
