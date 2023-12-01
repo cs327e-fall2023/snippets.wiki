@@ -1,4 +1,4 @@
-This guide has eleven parts. It walks you through how to set up Trino in your GCP project. Please reserve at least 30 minutes to go through the whole setup. 
+This guide has 12 parts. It walks you through how to set up Trino and Mongo on a Google Cloud VM. 
 
 [Trino](https://trino.io/docs/current/index.html) is a query federation service that allows us to query across diverse database sources, including MySQL, Postgres, MongoDB, and BigQuery. 
 
