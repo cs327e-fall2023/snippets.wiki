@@ -123,9 +123,10 @@ EOF
 ```
 7. If you do an `ls`, you should now see the four configuration files that you created, one per database system. 
 8. `sudo mv $HOME/*.properties /etc/trino/catalog/` 
-9. `sudo service trino restart`<br>
+9. `sudo service trino restart`
+10. Wait for 60 seconds and run: `sudo service trino status`. Make sure that the service is running before continuing on. <br>
 
-Note: each time you change a configuration under /etc/trino/catalog/, you should restart trino to load the changes.
+Note: each time you change a configuration file under `/etc/trino/catalog/`, you need to restart Trino to load the change.
 
 ### Part 6: Install MongoDB
 
@@ -255,9 +256,9 @@ If MongoDB is not running, start it up as follows:<br>
 ### Part 12: Configure Mongo to allow remote connections:
 
 1. SSH into your Trino VM (refer to Part 2 if you have questions on how to SSH):
-1. Run: `sudo vim /etc/mongod.conf`
+1. `sudo vim /etc/mongod.conf`
 1. Inside the `/etc/mongod.conf` file, replace `bindIp: 127.0.0.1` with: `bindIp: 0.0.0.0`
 1. Type: `:wq!` to save the file and quit vim
-1. Run: `sudo systemctl restart mongod` to restart MongoDB
-1. Run: `sudo systemctl status mongod` to make sure that Mongo is active
+1. `sudo systemctl restart mongod` to restart MongoDB
+1. `sudo systemctl status mongod` to make sure that Mongo is active
 1. Go back to your `final-project-mongodb.ipynb` and after changing the HOST and url variables, you should be able to connect to your new MongoDB server and run the rest of the cells in your notebook
