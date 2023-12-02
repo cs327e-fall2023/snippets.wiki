@@ -260,4 +260,4 @@ If MongoDB is not running, start it up as follows:<br>
 1. Type: `:wq!` to save the file and quit vim
 1. Run: `sudo systemctl restart mongod` to restart MongoDB
 1. Run: `sudo systemctl status mongod` to make sure that it's active
-1. Now go back to `final-project-mongodb.ipynb` and after changing the URL, you should be able to connect to your new Mongo and run the rest of the cells to create and populate the collection
+1. Now go back to your `final-project-mongodb.ipynb` and after changing the HOST and url variables, you should be able to connect to your new MongoDB server and run the rest of the cells in your notebook
