@@ -16,6 +16,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. For zone availability, click Single zone. 
 1. Click on customize your instance and expand the Connections section. 
 1. Under Connections, **check Private IP** and **uncheck Public IP**. Choose the default network for the private connection. This will bring up a new window asking you to set up a private services access connection. Click on the SET UP CONNECTION button. This will bring up a side-window. Click on Enable Service Networking API and choose Use an automatically allocated IP range. Click on Continue and Create Connection. Wait a couple of minutes until the private connection gets created.  
+1. In the Data Protection section, uncheck Enable point-in-time recovery to turn off binary logging.
 1. Don't make any other changes. 
 1. Click the Create Instance button to create your MySQL instance. 
 1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-fall2023/snippets/wiki/Jupyter) to create your Jupyter notebook environment. 
