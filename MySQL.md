@@ -19,7 +19,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. In the Data Protection section, uncheck Enable point-in-time recovery to turn off binary logging.
 1. Don't make any other changes. 
 1. Click the Create Instance button to create your MySQL instance. 
-1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-fall2023/snippets/wiki/Jupyter) to create your Jupyter notebook environment. 
+1. While your MySQL instance is being created, go to the [Jupyter Setup Guide](https://github.com/cs327e-spring2023/snippets/wiki/Jupyter) to create your Jupyter notebook environment. 
 1. Once your Jupyter environment is running, click on the OPEN JUPYTERLAB link. 
 1. Inside Jupyter, open a terminal window and run the command `sudo apt-get install default-mysql-client`
 1. In your home directory, create a `.my.cnf` file with the following content: 
