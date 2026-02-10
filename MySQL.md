@@ -30,7 +30,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 `password={password}`<br>
 `host={private IP address}`<br>
 
-Replace `{password}` with your actual password and `{private IP address}` with the IP address of your MySQL instance. Do not change the first two lines of the file. **If you don't know how to use vim, refer to [this guide](https://github.com/cs327e-fall2023/snippets/wiki/.my.cnf).**
+Replace `{password}` with your actual password (do not use '#' in it, or you can put double quotes around it) and `{private IP address}` with the IP address of your MySQL instance. Do not change the first two lines of the file. **If you don't know how to use vim, refer to [this guide](https://github.com/cs327e-fall2023/snippets/wiki/.my.cnf).**
 
 23. From terminal, run `chmod 600 ~/.my.cnf` to secure your file. 
 24. From terminal, run `mysql` to bring up the mysql client. If you're able to connect to your MySQL instance, your environment is set up properly. You should see this output:<br>
